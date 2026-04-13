@@ -1,0 +1,9 @@
+:root {
+    --bg: #39087a; --card: #1a0727; --accent: #5eead4; --error: #fb7185;
+}
+body { background: var(--bg); color: white; font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+.card { background: var(--card); padding: 2rem; border-radius: 8px; width: 350px; }
+.ui-input { width: 100%; padding: 12px; margin: 10px 0; background: transparent; border: 1px solid #334155; border-radius: 8px; color: white; box-sizing: border-box; }
+.field-error { color: var(--error); font-size: 0.8rem; margin-bottom: 10px; }
+.ui-btn { background: var(--accent); color: #12141d; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; }
+.checkbox-group { margin: 10px 0; font-size: 0.9rem; color: #94a3b8; }
